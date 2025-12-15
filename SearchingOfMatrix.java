@@ -1,6 +1,9 @@
 //SEARCHING OF MATRIX------------------------------------
+import java.util.*;
+public class SearchingOfMatrix {
 
-public class Matrices {
+    
+
 
     public static boolean search(int matrix[][], int key) {
         for (int i = 0; i < matrix.length; i++) {
